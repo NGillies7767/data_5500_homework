@@ -110,8 +110,8 @@ Use if statements and the Boolean variables created above to print a message to 
 c_age = input("What is the child's age? ")
 c_wt = input("What is the child's weight (in lbs)? ")
 try:
-    child_age = int(c_age)
-    child_wt = int(c_wt)
+    c_age = int(c_age)
+    c_wt = int(c_wt)
 except:
     raise TypeError
 crit_1 = c_age >= 12
