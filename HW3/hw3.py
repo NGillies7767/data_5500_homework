@@ -1,56 +1,69 @@
+### HW3: Nicolis Gillies:
 
-# Note: your file path below needs to match the full file path of the file your created in your environment
-# You can check that your file path by right clicking on it and copying the file path
-
-'''
-file = open("/home/ubuntu/environment/hw4/TSLA.txt")
-
+file = open("HW3/TSLA.txt") # Open TSLA.txt file and read the lines
 lines = file.readlines()
 
+prices = [] # empty list to store prices
+
+# for each line in TSLA.txt...
 for line in lines:
 
+    # make the price a float value with 2 decimal points, append to list of prices
     price = float(line)
+    price = round(price, 2)
+    prices.append(price)
 
-    price = round(price, 2) # to round the price to 2 decimals
 
-    print(price)
-'''
+first_buy = 0 # price of first stock purchase (also is a boolean! zero = False, nonzero = True)
+bought = False # have we bought stock?
+total_profit = 0 # overall total profit
 
-'''
-Loop through all the prices, calculating a 5 day moving average each time. 
-Each iteration of the loop should update the current_price (the newest line), and the 5 day moving average (the average of the previous 5 days).
-Add an if statement which checks to see if the current price is below the 5 day moving average * .98.  If it is, “buy” the stock, meaning keep track of the price you bought at.  Update a variable called “buy” with the buy price.
-Add an elif statement along with the if statement which checks to see if the current price is above the 5 day moving average * 1.02.  If it is, “sell” the stock, meaning calculate the profit of that trade: sell - buy.  You want to buy low and sell high, so sell - buy is hopefully positive.
-Add an else statement along with the if else if which does not buy or sell.
-'''
+# for every price AFTER the first 5 prices... (to calculate the prior 5-day moving average)
+print("TSLA Mean Reversion Strategy Output (2025-2026):")
+for i in range(5, len(prices)):
 
-# the basic logic, explained above, will look like this
-# this is not the complete logic, but you are allowed to copy/paste and start with this
+    # find the current price and determine the 5-day moving avg from the 5 prior prices
+    curr_price = prices[i]
+    fdm_sum = sum(prices[i-5:i])
+    fdm_avg = fdm_sum/5
 
-'''
-Current_price = #the next price in the list
-Avg_price = #average price for the 5 previous days
-if current_price < average * 0.98:
-    #buy
-    #update buy variable
-    #update first_buy variable if this is the first time you buy
-elif current_price > average * 1.02:
-    #sell
-    #calculate profit of this individual trade
-    #keep a running total of all profit
-else: 
-    # do nothing this iteration
-'''
+    # if current price is less than 98% of the 5-day moving avg, and we have not bought stock, we buy stock!
+    if (curr_price < (fdm_avg * 0.98)) and not bought:
+        
+        # buy stock at current price, indicate we have bought stock
+        buy = curr_price
+        bought = True
+        print(f"buy at: \t{buy} (iteration {i})")
+        # if this stock purchase is our first buy, save price of first stock buy
+        # and also indicates we bought our first stock
+        if not first_buy:
+            first_buy = curr_price
 
-'''
-Keep track of the first price you buy.
-Keep track of the profit each time you sell.  Print out the profit for each trade.  Keep a running total of profit from all trades.
-After the loop is complete, calculate the final_profit_percentage and print it to the console:
-    final_profit_percentage = ( total_profit / first_buy ) * 100
-'''
+    # else if current price is more than 102% of the 5-day moving avg, and we have bought stock, we sell stock!
+    elif (curr_price > fdm_avg * 1.02) and bought:
 
-'''
-Round the stocks prices to two decimals using the round() function, as shown in the code example above.
-Also round the output so they are two decimals as well.
-Add a "%" sign to your output.
-'''
+        # sell stock at current price, indicate we no longer have bought stock
+        sell = curr_price
+        bought = False
+        print(f"sell at:\t{sell}")
+        # calculate trade profit for current exchange, round to 2 decimals, add to overall profit
+        profit = sell - buy
+        curr_profit = round(profit, 2)
+        print(f"trade profit:\t{curr_profit}")
+        total_profit += curr_profit
+
+    # else, we don't buy nor sell
+    else:
+        # skip, move to next day
+        continue
+
+
+# Time to print results!
+print("----------------------------------")
+print(f"Total profit:\t{total_profit}")
+print(f"First buy:\t{first_buy}")
+
+# Calculate percent return of overall profit compared to the first purchase of stock
+profit_percent = (total_profit/first_buy)*100
+profit_percentage = round(profit_percent, 2)
+print(f"% return:\t{profit_percentage}%")
