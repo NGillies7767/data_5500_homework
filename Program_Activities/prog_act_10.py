@@ -65,12 +65,12 @@ have been updated.
 
 import json
 
-with open("person.json", "w") as person:
+with open("Program_Activities/person.json", "w") as person:
     person_json = json.load(person)
 
 person_json["age"] += 1
 
-with open("person.json", "w") as person:
+with open("Program_Activities/person.json", "w") as person:
     json.dump(person_json, person)
 
 
