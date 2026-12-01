@@ -25,6 +25,6 @@
 
 import json, csv, os
 
-OW_key = os.environ["OW_key"]
+OW_key = os.environ["fp.env"]
 print(OW_key)
 
