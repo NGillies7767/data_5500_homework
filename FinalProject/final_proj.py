@@ -23,10 +23,13 @@
 ## Code reviews must be completed no later than the last day of finals week, NO EXCEPTIONS.
 ## You are welcome to do a code review as soon as you have the project completed. No need to wait until finals week.
 
-import json, csv, os
+import json, os
 from dotenv import load_dotenv
 
 load_dotenv()
-OW_key = os.getenv("OW_key")
-print(OW_key)
+OW_key = os.getenv("OW_key") # retrieve OpenWeather API key
+US_ISO = 840 # ISO-3166 code for USA
+zip_codes = 84015 # zip codes in UT, USA
 
+# http://api.openweathermap.org/geo/1.0/zip?zip={zip code},{country code}&appid={API key} # Geocoding API
+# 
