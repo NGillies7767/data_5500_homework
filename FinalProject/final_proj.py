@@ -24,7 +24,9 @@
 ## You are welcome to do a code review as soon as you have the project completed. No need to wait until finals week.
 
 import json, csv, os
+from dotenv import load_dotenv
 
-OW_key = os.environ["fp.env"]
+load_dotenv()
+OW_key = os.getenv("OW_key")
 print(OW_key)
 
