@@ -26,28 +26,35 @@
 import json, os, requests
 from dotenv import load_dotenv
 
-def geocodeRequest(key = str, iso = str, zip = int):
-    # Pulls name, latitude, and longitude of given zip code within country given by ISO-3166 code.
-    req = requests.get(f"http://api.openweathermap.org/geo/1.0/zip?zip={zip},{iso}&appid={key}") # Geocoding API
-    geo_dict = json.loads(req.text)
-    return geo_dict
-
-def weatherRequest(key = str, lat = str, lon = str):
-    # Pulls weather data from given latitude/longitude with current timeline
-    ### WORK ON THIS CALL
-    # req = requests.get(f"https://api.openweathermap.org/data/4.0/onecall/timeline/current?lat={lat}&lon={lon}&appid={key}")
-    req = requests.get(f"https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={key}")
-    weather_dict = json.loads(req.text)
-    return weather_dict
+def subjectRequest(subject = str, page = 0, limit = 10, offset = int):
+    # Returns a list of works with a certain subject, with the page being offset of list and limit being total works displayed
+    # If not page, using argument offset will override page requirement
+    if not offset:
+        offset = page * limit
+    req = requests.get(f"http://openlibrary.org/subjects/{subject}.json?offset={offset}&limit={limit}")
+    subj_dict = json.loads(req.text)
+    return subj_dict
 
 load_dotenv()
-OW_key = os.getenv("OW_key") # retrieve OpenWeather API key
-US_ISO = "US" # ISO-3166 code for USA
-zip_codes = [84101, 84015] # zip codes in UT, USA
 
-clinton_geo = geocodeRequest(OW_key, US_ISO, zip_codes[1])
-print(clinton_geo)
-clinton_lat = clinton_geo["lat"]
-clinton_lon = clinton_geo["lon"]
-clinton_weather = weatherRequest(OW_key, clinton_lat, clinton_lon)
-print(clinton_weather)
+last_page = False # indicates last page of works
+page = 0 # current page of total works
+call_limit = 15 # limit of works displayed per API call
+
+# While we have a next page of works available
+while not last_page:
+    # Call subject of python, create list of works (limit=15)
+    python_subj_dict = subjectRequest("python", page=page, limit=call_limit)
+    python_works_dict = python_subj_dict["works"]
+    call_limit = python_subj_dict
+
+    # If page has less than 15, then this is last iteration
+    if len(python_works_dict) < call_limit:
+        last_page = True
+
+    # For each work, append to dictionary
+    for work in python_works_dict:
+        print(i)
+        print(work["title"])
+        i+=1
+    page += 1
