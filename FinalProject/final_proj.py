@@ -1,13 +1,3 @@
-### Requirements for Final Proj:
-
-## Perform analysis on the data. (40 points)
-#   Analysis can include a variety of forms of analysis (min/max/mean/trends/comparisons). Analysis should pertain to your project.
-#   Come talk to us if you can't figure out an analysis to run. 
-
-## You MUST sign up for a code review to present your final project to the professor or the TAs.
-## Code reviews must be completed no later than the last day of finals week, NO EXCEPTIONS.
-## You are welcome to do a code review as soon as you have the project completed. No need to wait until finals week.
-
 ### Final Project: Nicolis Gillies:
 
 import csv # csv: For saving data to csv files
@@ -189,7 +179,7 @@ def saveResults(results: dict):
 ### Data Gathering + Data Manipulation:
 
 CALL_LIMIT = 100
-SUBJECTS = ["Python", "C", "Java", "C++", "SQL"]
+SUBJECTS = ["Python", "C", "Java", "Javascript", "SQL"]
 
 # Initialize data dictionary, then get works for each listed subject,
 # process any new books added, then add data to dict for analysis
@@ -230,3 +220,9 @@ saveResults(json_dict)
 
 
 ### Analysis Interpretation:
+# According to Statistica (https://www.statista.com/statistics/793628/worldwide-developer-survey-most-used-languages/),
+# ITransition (https://www.itransition.com/developers/in-demand-programming-languages), and the TIOBE index (https://www.tiobe.com/tiobe-index/),
+# the most popular programming languages are Python, C/C++/C#, Java, Javascript, and SQL. The ability to utilize these programming languages are vital to the
+# modern software world. Ultimately, understanding these languages are important for the maximization of opportunities. Using Open Library, just how available
+# are these resources to the public?
+# ... (TO BE CONTINUED)
