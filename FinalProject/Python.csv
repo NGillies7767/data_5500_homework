@@ -1,0 +1,138 @@
+cover_id,title,authors,pub_scan,has_fulltext
+1312568,Learning Python,"['Mark Lutz', 'David Ascher']",False,True
+988215,Python,['Mark Lutz'],False,True
+7363360,Think Python,"['Allen B. Downey', 'Allen Downey']",True,True
+805644,Programming Python,['Mark Lutz'],False,True
+8078288,Python for bioinformatics,['Sebastian Bassi'],False,False
+NA,Introduction to Python for Science and Engineering,['David J. Pine'],False,False
+9721114,Mining the Social Web,['Matthew A. Russell'],False,True
+389166,Python in a Nutshell,"['Alex Martelli', 'Anna Ravenscroft', 'Steve Holden']",False,True
+6681113,Head First Python,['Paul Barry'],False,True
+6956191,Think Stats,['Allen B. Downey'],True,True
+7363640,Automate the Boring Stuff with Python,['Al Sweigart'],True,True
+7548132,Python For Data Analysis,['Wes McKinney'],False,False
+NA,Making music with computers,['Bill Manaris'],False,False
+388536,Python Cookbook,"['Alex Martelli', 'David Ascher', 'David M. Beazley', 'Brian K. Jones']",False,True
+8509385,Python for Everyone,"['Cay S. Horstmann', 'Rance D. Necaise']",False,True
+6296394,Natural Language Processing With Python,"['Edward Loper', 'Steven Bird', 'Ewan Klein']",False,False
+389160,Twisted Network Programming Essentials,"['Abe Fettig', 'Jessica McKellar']",False,True
+NA,Tour of Data Science,['Nailong Zhang'],False,False
+8743408,Fluent Python,['Luciano Ramalho'],False,True
+13546912,Pandas for Everyone,['Daniel Chen'],False,False
+NA,Introduction to Modeling and Simulation with MATLAB® and Python,"['Steven I. Gordon', 'Brian Guilfoos']",False,False
+7387255,Web Scraping with Python,['Ryan Mitchell'],False,True
+1984278,The book of Python,"['John A. Goebel', 'Adil Hasan', 'Francesco Tehrani']",False,False
+6672515,Head First Programming,"['Paul Barry', 'David Griffiths']",False,False
+8508584,Think Complexity: Complexity Science and Computational Modeling,['Allen B. Downey'],False,False
+NA,Introduction to Python Programming,"['Gowrishankar S', 'Veena A']",False,False
+8513254,Mastering Python Design Patterns,['Sakis Kasampalis'],False,True
+14695468,Survival Analysis with Python,['Avishek Nag'],False,False
+7863338,Think Bayes,['Allen B. Downey'],False,False
+10285248,Python for Experimental Psychologists,['Edwin S. Dalmaijer'],False,False
+8512502,Python for Everybody,['Charles R. Severance'],True,True
+13086574,Data wrangling with Python,['Jacqueline Kazil'],False,True
+10144350,Python machine learning,['Sebastian Raschka'],False,True
+7503511,Introducing Python,['Bill Lubanovic'],False,True
+10357241,Bite-Size Python,['April Speight'],False,False
+12401056,Exploratory Programming for the Arts and Humanities,['Nick Montfort'],False,False
+7867507,Learning Ipython For Interactive Computing And Data Visualization,['Cyrille Rossant'],False,False
+8773342,Pygame - Initiez-vous au développement de jeux vidéo en Python,['Benoît Prieur'],False,False
+8623555,Bioinformatics programming using Python,['Mitchell L. Model'],False,False
+7851275,Introduction To Computation And Programming Using Python,['John Guttag'],False,True
+8701198,NumPy Cookbook,['Ivan Idris'],False,True
+NA,Python 3 Text Processing with NLTK 3 Cookbook,['Jacob Perkins'],False,False
+NA,Introduction to Computational Models with Python,['Jose M. Garrido'],False,False
+NA,Python Machine Learning,['Wei-Meng Lee'],False,False
+7481281,Flask Web Development,['Miguel Grinberg'],False,False
+12821536,Python Data Analysis,['Ivan Idris'],False,True
+8508810,Test-Driven Development with Python,['Harry J.W. Percival'],False,True
+NA,Python Data Science Cookbook,['Gopi Subramanian'],False,False
+12423995,Architecture Patterns with Python,"['Harry J.W. Percival', 'Bob Gregory']",True,True
+NA,Gentle Introduction to Effective Computing in Quantitative Research,"['Harry J. Paarsch', 'Konstantin Golyaev']",False,False
+8509147,Python Web Scraping Cookbook,['Michael Heydt'],False,False
+8845847,MyLab Programming with Pearson eText -- Access Code Card -- for Starting Out with Python,['Tony Gaddis'],False,False
+NA,Let Us Python,['Yashavant Kanetkar'],False,False
+7435335,Introduction to Machine Learning with Python,"['Andreas C. Mueller', 'Sarah Guido']",False,True
+8513328,Cython: A Guide for Python Programmers,['Kurt W. Smith'],False,False
+11404762,Learning Scientific Programming with Python,['Christian Hill'],False,True
+411150,Python Essential Reference,['David M. Beazley'],False,False
+8512092,Python Data Science Handbook,['Jake VanderPlas'],False,True
+NA,Learning Python Design Patterns - Second Edition,['Chetan Giridhar'],False,False
+8512778,Python Data Analysis Cookbook,['Ivan Idris'],False,False
+12754181,Learning Predictive Analytics with Python,['Ashish Kumar'],False,True
+8512923,Mastering Python Scientific Computing,['Hemant Kumar Mehta'],False,False
+8512725,OpenCV with Python Blueprints,['Michael Beyeler'],False,True
+6906689,Practical Django Projects,['James Bennett'],False,False
+8509391,Pandas Cookbook,['Theodore Petrou'],False,True
+14357489,Data visualization with Python and JavaScript,['Kyran Dale'],False,True
+10653302,Learning Cython Programming - Second Edition,['Philip Herron'],False,False
+NA,Python for bioinformatics,['Sebastian Bassi'],False,False
+NA,Python Made Simple,['Rydhm Beri'],False,False
+NA,Python Recipes Handbook,['Joey Bernard'],False,False
+NA,Learning Internet of Things,['Peter Waher'],False,False
+NA,Starting Out with Python,['Tony Gaddis'],False,False
+1239012,Game Programming,['Andy Harris'],False,False
+14628252,Python pratico,['Paolo Aliverti'],False,False
+8401758,Ядро геометричного моделювання Open CASCADE Technology для Python-програмістів,['Volodymyr Kopei'],True,True
+10357893,Revel for Starting Out With Python -- Access Card,['Tony Gaddis'],False,False
+8647809,Exploring Python,"['Markus Nix', 'Martin Grimme']",False,False
+14906138,Calculus Unraveled,['Mike X Cohen'],False,False
+14906242,Modern Statistics,['Mike X Cohen'],False,False
+8758915,Python Basics,[],True,True
+8513596,"Lightweight Django: Using REST, WebSockets, and Backbone","['Julia Elman', 'Mark Lavin']",False,False
+8077719,Introduction to Computing,['David Evans'],True,True
+7732552,Python for Scientists,['John M. Stewart'],False,False
+7553456,Python For Scientists,['John M. Stewart'],False,False
+10296630,Building Python Programs,"['Stuart Reges', 'Marty Stepp', 'Allison Obourn']",False,False
+9322714,Data Science,"['Chantal D. Larose', 'Daniel T. Larose']",False,False
+9707861,Getting Started with Python Data Analysis,"['Phuong Vo.T.H', 'Martin Czygan']",False,False
+8037872,Getting started with Raspberry Pi,"['Richardson, Matt (Technologist)']",False,True
+15257640,Benchmark Their Codebase,['Ravi Vale'],False,False
+15257641,Claude Code Skills Anywhere,['Ravi Vale'],False,False
+15257646,"Retry the System, Not the Model",['Ravi Vale'],False,False
+15258907,The Official VisualHedy (vHedy) Guide and Lesson Book,['The InventOrium Team'],False,False
+NA,Practical Approach for Machine Learning and Deep Learning Algorithms,"['Abhishek Kumar Pandey', 'Pramod Singh Rathore', 'S. Balamurugan']",False,False
+15287158,Redis,[],False,False
+14567218,Easiest way to learn Python,['Phoenix Jatrix'],False,False
+10546711,Python dla wszystkich,['Charles R. Severance'],False,False
+8404333,Мова програмування Python для інженерів і науковців,['Volodymyr Kopei'],True,True
+NA,Complex Network Analysis in Python,['Dmitry Zinoviev'],False,False
+NA,Introduction to Machine Learning with Python,['Andreas C.  Müller; Sarah Guido'],False,False
+12172345,Learning data mining with Python,['Robert Layton'],False,True
+8509054,Data Science and Analytics with Python (Chapman & Hall/CRC Data Mining and Knowledge Discovery Series),['Jesus Rogel-Salazar'],False,False
+8510202,Hands-On Data Science and Python Machine Learning,['Frank Kane'],False,False
+8512126,Django: Web Development with Python,"['Samuel Dauzon', 'Aidas Bendoraitis', 'Arun Ravindran']",False,False
+7416883,Getting Started with Raspberry Pi,"['Shawn P. Wallace', 'Matt Richardson']",False,True
+11027115,Ḳinah tseḥorah,['Yaácov Ravid'],False,True
+8511996,OpenCV: Computer Vision Projects with Python,"['Joseph Howse', 'Prateek Joshi', 'Michael Beyeler']",False,True
+8511641,Artificial Intelligence with Python: A Comprehensive Guide to Building Intelligent Apps for Python Beginners and Developers,['Prateek Joshi'],False,False
+861128,Practical Python,['Magnus Lie Hetland'],False,True
+8508102,Machine Learning with Python Cookbook: Practical Solutions from Preprocessing to Deep Learning,['Chris Albon'],False,False
+8509976,Python Digital Forensics Cookbook: Effective Python recipes for digital investigations,"['Preston Miller', 'Chapin Bryce']",False,True
+8508725,"Python Programming Blueprints: Build nine projects by leveraging powerful frameworks such as Flask, Nameko, and Django","['Daniel Furtado', 'Marcus Pennington']",False,False
+8511964,Machine Learning for the Web,['Andrea Isoni'],False,False
+NA,Learning Scrapy,['Dimitrios Kouzis-Loukas'],False,False
+8507720,Data Visualization with Python: Create an impact with meaningful data insights using interactive and engaging visuals,"['Mario Döbler', 'Tim Größmann']",False,False
+8512812,Spark for Python Developers: A concise guide to implementing Spark big data analytics for Python developers and building a real-time and insightful trend tracker data-intensive app,['Amit Nandi'],False,False
+7470185,Beginning Programming With Python For Dummies,['John Paul Mueller'],False,False
+8509439,Beginning Programming with Python For Dummies,['John Paul Mueller'],False,False
+8509015,"Functional Python Programming: Discover the power of functional programming, generator functions, lazy evaluation, the built-in itertools library, and monads, 2nd Edition",['Steven F. Lott'],False,False
+8508970,Django RESTful Web Services: The easiest way to build Python RESTful APIs and web services with Django,['Gaston C. Hillar'],False,False
+8508355,TensorFlow 1.x Deep Learning Cookbook: Over 90 unique recipes to solve artificial-intelligence driven problems with Python,"['Antonio Gulli', 'Amita Kapoor']",False,False
+8510254,Daniel Arbuckle's Mastering Python,['Daniel Arbuckle'],False,False
+8509674,Learning pandas - Second Edition: High performance data manipulation and analysis using Python,['Michael Heydt'],False,False
+8512820,Mastering Python: Master the art of writing beautiful and powerful Python by using all of the features that Python 3.5 offers,['Rick van Hattem'],False,False
+12537217,Python hunting,['Marley Adair'],False,True
+8509622,"Python Programming: An Introduction to Computer Science, 3rd Ed.",['John Zelle'],False,False
+8511891,Mastering Machine Learning with Python in Six Steps: A Practical Implementation Guide to Predictive Data Analytics Using Python,['Manohar Swamynathan'],False,True
+12794807,Machine Learning,['Matt Harrison'],False,True
+15149799,Limbajul de programare Python 3 pentru non-programatori,['Nicolae Sfetcu'],False,False
+8182355,Curso,['Eugenia Bahit'],True,True
+8155686,Aprendiendo a programar en Python con mi computador,"['Sergio Rojas', 'Héctor Fernández', 'Juan Carlos Ruiz']",True,True
+8138238,Python para todos,['Raúl González Duque'],True,True
+8138241,Python Guide Documentation,['Kenneth Reitz'],True,True
+8076858,Introducción a la programación con Python 3,"['Andrés Marzal Varó', 'Isabel Gracia Luengo', 'Pedro García Sevilla']",True,True
+8076841,Introducción a la programación con Python,"['Andrés Marzal Varó', 'Isabel Gracia Luengo']",True,True
+15253879,Python негіздері,['Санжар Серікхан'],False,False
+9000406,Learn Programming,['Antti Salonen'],True,True
+NA,"Java, Prolog ja Python",['Ilkka Kokkarinen'],False,False

@@ -1,0 +1,239 @@
+cover_id,title,authors,pub_scan,has_fulltext
+805582,Learning Perl,"['Randal L. Schwartz', 'Tom Phoenix', 'brian d foy']",False,True
+10737959,JavaScript,['David Flanagan'],False,True
+10724347,Professional JavaScript for Web developers,['Nicholas C. Zakas'],False,False
+10724321,JavaScript,['David Flanagan'],False,True
+8619642,The Art of Seo,"['Eric Enge', 'Stephan Spencer', 'Jessie Stricchiola', 'Rand Fishkin']",False,True
+7082166,Eloquent Javascript,['Marijn Haverbeke'],True,True
+388713,PHP,"['Rasmus Lerdorf', 'James Guérin']",False,True
+7266902,Perl Cookbook,"['Tom Christiansen', 'Nathan Torkington', 'Tom Christiansen']",False,True
+6821912,Dynamic HTML,['Danny Goodman'],False,True
+5724818,"Learning PHP, MySQL & JavaScript",['Robin Nixon'],False,True
+3863999,JavaScript for dummies,['Emily A. Vander Veer'],False,True
+7949713,VBScript in a nutshell,"['Paul Lomax', 'Ron Petrusha', 'Matt Childs']",False,True
+12539693,You Don't Know JS Yet,['Kyle Simpson'],False,False
+388536,Python Cookbook,"['Alex Martelli', 'David Ascher', 'David M. Beazley', 'Brian K. Jones']",False,True
+7419725,JavaScript and jQuery,['Jon Duckett'],False,False
+12438759,Smart Computing with Opensource Platforms,"['Amartya Mukherjee', 'Nilanjan Dey']",False,False
+8195217,"Beginning PHP5, Apache, and MySQL Web development",['Elizabeth Naramore'],False,True
+6296394,Natural Language Processing With Python,"['Edward Loper', 'Steven Bird', 'Ewan Klein']",False,False
+7953452,Ajax Hacks,['Bruce W. Perry'],False,True
+8509497,JavaScript Absolute Beginner's Guide,['Kirupa Chinnathambi'],False,False
+9245523,JavaScript,"['Douglas Crockford', 'Ke luo ke fu de', 'Yan xue kun', 'Douglas Crockford']",False,True
+9546492,"Building Android apps with HTML, CSS, and JavaScript",['Jonathan Stark'],False,False
+NA,Revival,['Paul W. Ross'],False,False
+7441150,Ruby best practices,['Gregory T. Brown'],False,False
+8649691,Flex & bison,['John R. Levine'],False,False
+6448175,"Beginning HTML, XHTML, CSS, and JavaScript",['Jon Duckett'],False,False
+8686220,Learning web design,['Jennifer Niederst Robbins'],False,False
+8513323,JavaScript Cookbook,['Shelley Powers'],False,True
+534289,Mastering JSP,['Todd Cook'],False,False
+534547,Setting up LAMP,['Eric Rosebrock'],False,False
+302139,Making use of PHP,['Ashok Appu'],False,True
+302140,Making use of JSP,['Madhushree Ganguli'],False,False
+3371691,Adobe AIR 1.5 Cookbook,"['David Tucker', 'Marco Casario', 'Koen De Weggheleire', 'Rich Tretola']",False,False
+7320791,Dreamweaver CS6,['David Sawyer McFarland'],False,False
+8645449,Enterprise Rails,['Dan Chak'],False,False
+304296,Custom CGI Scripting with Perl,['Kevin Hanegan'],False,True
+7823450,Hadoop Operations,['Eric Sammer'],False,True
+1335307,Advanced PHP programming,['George Schlossnagle'],False,False
+7863290,Interactive Data Visualization For The Web,['Scott Murray'],False,True
+7262421,jQuery,['David Flanagan'],False,False
+7740730,Developing BackboneJs Applications,['Addy Osmani'],False,False
+7262408,High Performance JavaScript,['Nicholas C. Zakas'],False,False
+4640658,JavaScript,['Don Gosselin'],False,True
+61345,JSP,['Phil Hanna'],False,True
+7823642,Learning the IOS 4 SDK for JavaScript Programmers,['Danny Goodman'],False,False
+805926,Mastering Perl/Tk,"['Stephen O. Lidie', 'Nancy Walsh']",False,True
+411066,PHP Certification Study Guide,['Zend Technologies'],False,True
+6672670,Python for Unix and Linux System Administration,['Noah Gift'],False,False
+8695591,Mobile design and development,['Brian Fling'],False,True
+9740223,Closure,['Michael Bolin'],False,False
+NA,Internet,"['Tero Linjama', 'Henri Sirola']",False,False
+1307806,AI4U,['Arthur T. Murray'],False,False
+8515184,Appcelerator Titanium,['John Anderson'],False,True
+8514756,HTML5 iPhone Web Application Development,['Alvin Crespo'],False,True
+89898,JavaScript developer's resource,"['Kamran Husain', 'Jason Levitt']",False,True
+7596541,Mobile Javascript Application Development,['Adrian Kosmaczewski'],False,False
+7241944,Supercharged JavaScript graphics,['Raffaele Cecco'],False,False
+7778779,Speaking JavaScript,['Axel Rauschmayer'],True,True
+410413,Sams teach yourself JavaScript 1.3 in 24 hours,['Michael G. Moncur'],False,True
+9713845,JavaScript For Kids For Dummies,"['Chris Minnick', 'Eva Holland']",False,True
+7242499,Javascript Web Applications,['Alex MacCaw'],False,False
+2424131,Professional Refactoring in Visual Basic,['Danijel Arsenovski'],False,False
+301696,Java programming with CORBA,"['Vogel, Andreas']",False,True
+8208477,Agile web application development with Yii1.1 and PHP5,['Jeffrey Winesett'],False,True
+861440,Pro JSP 2,"['Simon Brown', 'Sam Dalton', 'Daniel Jepp', 'Dave Johnson', 'Sing Li', 'Matt Raible']",False,False
+8512954,Learning AngularJS,['Brad Dayley'],False,True
+7866346,Extending Jquery,['Keith Wood'],False,True
+6444025,PHP 5 in Practice,['Elliott White III'],False,False
+411002,"Sams Teach Yourself PHP, MySQL and Apache All-in-One",['Julie C. Meloni'],False,True
+2424284,Professional Visual Basic 2008,['Bill Evjen'],False,True
+305249,Programming the Network with Perl,['Paul Barry'],False,False
+805916,Programming the Perl DBI,['Alligator Descartes'],False,True
+9273656,Creating Applications with Mozilla,"['David Boswell', 'Brian King', 'Ian Oeschger', 'Pete Collins', 'Eric Murphy']",True,True
+7262394,JavaScript Patterns,['Stoyan Stefanov'],False,True
+NA,Java-ohjelmointi,"['Petri Kiuttu', 'Suomen atk-kustannus']",False,False
+NA,HTML-ohjelmointi,"['Sami Köykkä', 'Suomen atk-kustannus']",False,False
+NA,WWW-ohjelmointi,"['Mikko Kontio', 'Kimmo Vierimaa', 'Pekka Niskanen']",False,False
+NA,JavaScript,['Juha Peltomäki'],False,False
+6401254,Ajax,['Steven Holzner'],False,True
+8509363,Head First Android Development,"['Dawn Griffiths', 'David Griffiths']",False,True
+951606,Building Online Communities with PhpBB 2,['Stoyan Stefanov'],False,False
+805772,CGI programming with Perl,['Scott Guelich'],False,True
+410855,Sams Teach Yourself CGI in 24 Hours,['Richard Colburn'],False,True
+1141844,Dynamic HTML,['Jeff Rule'],False,True
+554732,PHP by example,['Toby Butzon'],False,False
+62246,How to do everything with PHP & MySQL,['Vikram Vaswani'],False,True
+10336838,Adobe edge animate,['Chris Grover'],False,True
+14318047,Responsive Web Design with HTML5 and CSS3 - Second Edition,['Ben Frain'],False,True
+304050,Introduction to Interactive Programming on the Internet,['Craig D. Knuckles'],False,True
+14357489,Data visualization with Python and JavaScript,['Kyran Dale'],False,True
+7863304,Getting Started with BeagleBone,['Matt Richardson'],False,False
+8658000,Head first JavaScript,['Michael Morrison'],False,False
+8513109,AngularJS UI Development,"['Amit Gharat', 'Matthias Nehlsen']",False,True
+554536,JavaScript goodies,['Joe Burns'],False,True
+8647905,Ext JS 4 first look,['Loiane Groner'],False,False
+67023,Server Scripts With Visual Javascript (Hands-on Web Development),['Dan Rahmel'],False,False
+1971188,"Practical JavaScript, DOM Scripting and Ajax Projects",['Frank Zammetti'],False,False
+554832,MCAD/MCSD Training Guide (70-315),['Amit Kalani'],False,True
+8259472,The Principles of Object-Oriented JavaScript,['Nicholas C. Zakas'],False,False
+942260,Doing Web development,['Deborah Kurata'],False,True
+2111796,The PEAR Installer Manifesto,['Gregory Beaver'],False,True
+861472,Beginning PHP and MySQL 5,['W. Jason Gilmore'],False,False
+2971119,PHP 6 Fast and Easy Web Development,['Matt Telles'],False,True
+534458,Java 2 Web Developer Certification Study Guide,['Natalie Levi'],False,True
+861468,Practical Mono (Expert's Voice in Open Source),['Mark Mamone'],False,False
+90490,HTML 3.0 CD with JavaScript for the Mac and Power Mac,['Vivian Neou'],False,True
+NA,Java Illuminated,"['Julie Anderson', 'Hervé Franceschi']",False,False
+11968654,JavaScript Succinctly,['Cody Lindley'],False,False
+13766123,Розробка веб-сайтів для початківців,['Сергій Курінний'],True,True
+14625143,Cómo convertirte en frontend,['Angelo Leva'],False,False
+14569337,"Proiectarea, dezvoltarea şi întreţinerea siturilor web",['Nicolae Sfetcu'],False,False
+6771310,Adaptive Web Design,['Aaron Gustafson'],False,False
+9473047,Webscripting unter Windows,['Ralph Steyer'],False,False
+8214012,Pro Hadoop,['Jason Venner'],False,True
+8654899,Internetprogrammierung,['Ju rgen Bayer'],False,False
+8680291,JavaScript,['Elmar Dellwig'],False,False
+9682071,Java-Script in 21 Tagen,['Ralph Steyer'],False,False
+8316248,Java EE 6 development with Netbeans 7,['David R. Heffelfinger'],False,True
+8636293,The Definitive Guide to Plone,['Maurizio Delmonte'],False,False
+9722032,Zend framework,['Vikram Vaswani'],False,False
+8706256,PHP 5 social networking,['Michael Peacock'],False,False
+7349102,Adobe Photoshop CS2,[],False,False
+NA,Sams teach yourself Visual J++ 6 in 21 days,['Richard C. Leinecker'],False,False
+554674,Special Edition Using Java Server Pages and Servlets,['Mark Wutka'],False,True
+14357280,Visual Storytelling with D3,['Ritchie S. King'],False,True
+742459,Pragmatic Ajax,['Justin Gehtland'],False,True
+8706235,PHP & MySQL for dummies,['Janet Valade'],False,False
+8706252,PHP Oracle web development,['Yuli Vasiliev'],False,False
+15101307,Hacking with React,['Paul Hudson'],True,True
+15144432,HTMX + ColdFusion Infinite Scroll,[],False,False
+2951531,Beginning VB 2008: From Novice to professional (Beginning: from Novice to Professional),['Christian Gross'],False,True
+8511881,Learning jQuery 3 - Fifth Edition,"['Adam Boduch', 'Jonathan Chaffer', 'Karl Swedberg']",False,False
+8514642,3D Game Programming for Kids,['Chris Strom'],False,True
+8735724,Workshop JavaScript,['Stefan Mintert'],False,False
+8509640,Learning Angular - Second Edition: A no-nonsense guide to building real-world apps with Angular 5,"['Christoffer Noring', 'Pablo Deeleman']",False,True
+8509951,Web Development with MongoDB and Node - Third Edition: Build fast web applications for handling any kind of data,"[""Bruno Joseph D'mello"", 'Mithun Satheesh', 'Jason Krol']",False,False
+8680167,Java EE 5 development with NetBeans 6,['David R. Heffelfinger'],False,False
+8513022,Switching to Angular 2,['Minko Gechev'],False,True
+554423,Using Java 1.2,"['Morgan, Michael']",False,True
+9122005,Programación y personalización SIG,['Alberto Gavarró Rodríguez'],True,True
+554363,Using Visual J++ 6,['Scott Mulloy'],False,False
+2228693,Open Java,"['Stephan Fischer', 'Abdulmotaleb El Saddik', 'Achim Steinacker']",False,False
+15271929,From Containers to Kubernetes with Node.js,['Kathleen Juell'],True,True
+8508409,Building Enterprise JavaScript Applications,['Daniel Li'],False,False
+12458319,Learning Patterns,"['Lydia Hallie', 'Addy Osmani']",True,True
+6436834,Java Programming with CORBA,['Gerald Brose'],False,False
+NA,Opeta itsellesi Java-ohjelmointi,"['Petri Kiuttu', 'Juha Niemi', 'Suomen atk-kustannus']",False,False
+8060866,20 Things I Learned About Browsers and the Web,['Google (Firm)'],False,False
+NA,JavaScript for Modern Web Development,"['Alok Ranjan', 'Abhilasha Sinha', 'Ranjit Battewad']",False,False
+NA,JavaScript. Aplikacje WWW,['Alex MacCaw'],False,False
+NA,JavaScript. Wprowadzenie,"['Powers, Shelley; Powers, Shelley']",False,False
+NA,Lua Quick Start Guide,['Gabor Szauer'],False,False
+NA,Iron-Clad Java,"['Jim Manico', 'August Detlefsen']",False,False
+8286512,Das Curry-Buch,"['Hannes Mehnert', 'Jens Ohlig', 'Stefanie Schirmer']",False,False
+11699419,Professionelle Websites,['Stefan Münz'],False,True
+8641346,Dynamische iPhone-Anwendungen entwickeln,['Lee S. Barney'],False,False
+8641327,Dynamic Web-Publishing,['Dirk Louis'],False,False
+8635091,"Das eigene Web mit HTML, CSS und JavaScript",['Christian Wenz'],False,False
+9480582,Professionelle Websites,['Stefan Mu nz'],False,False
+13141779,Ionic Framework by Example,['Sani Yusuf'],False,True
+NA,Opeta itsellesi JavaScript-ohjelmointi,"['Petri Kiuttu', 'Juha Niemi', 'Suomen atk-kustannus']",False,False
+NA,Opeta itsellesi Java,"['Petri Kiuttu', 'Juha Niemi', 'Suomen atk-kustannus']",False,False
+NA,Dynaaminen HTML käytännössä,"['Jesper Ek', 'Karl-Johan Norén', 'Risto Torkkeli']",False,False
+NA,Kotisivujen suunnittelu,"['Jesper Ek', 'Reijo Lundahl', 'Anna Ekinge', 'Risto Torkkeli', 'Anna Maria Ström']",False,False
+NA,WWW-ohjelmointi,['Juha Peltomäki'],False,False
+NA,WWW-kotisivun tekeminen,"['Tero Linjama', 'Henri Sirola', 'Pekka Veistola']",False,False
+NA,JavaScript-ohjelmointi,"['Jesper Ek', 'Rasmus Ekman', 'Reijo Lundahl']",False,False
+NA,JavaScript trainer,"['Michael G. Moncur', 'Pekka Virpi']",False,False
+NA,JavaScript 1.3 -ohjelmointi,"['Jesper Ek', 'Ulrika Eriksson', 'Ulla Eriksson', 'Reijo Lundahl']",False,False
+NA,HTML 4,['Tero Linjama'],False,False
+NA,JavaScript,"['Michael G. Moncur', 'Pekka Virpi']",False,False
+NA,Dreamweaver 4,"['Anne-Marie Yerks', 'John Pickett', 'Petri Miettinen', 'Docendo (yhtiö)']",False,False
+NA,Kotisivut,"['Raymond Pirouz', 'Juha Talasmäki']",False,False
+15648359,"Jquery Mobile Web Development Essentials, Third Edition","['Raymond Camden', 'Andy Matthews']",False,True
+NA,Dreamweaver 3 -käsikirja,"['Jesper Ek', 'Anna Wetterström', 'Risto Torkkeli']",False,False
+NA,HTML & XHTML,"['Dick Oliver', 'Jussi Arola']",False,False
+8509038,"Mastering Blockchain: Distributed ledger technology, decentralization, and smart contracts explained, 2nd Edition",['Imran Bashir'],False,False
+8113061,Learning Vue.js 2,['Olga Filipova'],False,False
+8508279,Mastering Modular JavaScript,['Nicolas Bevacqua'],False,False
+8515220,Sencha Touch 2 Up and Running: Building Enterprise Cross-Platform Mobile Web Applications,['Adrian Kosmaczewski'],False,True
+461735,Inside XML (Inside),['Steven Holzner'],False,True
+NA,Inside XHTML,"['Frank Boumphrey', 'Kauko Kolehmainen']",False,False
+NA,Macromedia Dreamweaver,"['J. Tarin Towers', 'Veli-Pekka Ketola']",False,False
+NA,XHTML,['Tero Linjama'],False,False
+3863401,Danny Goodman's JavaScript handbook,['Danny Goodman'],False,True
+7836328,"Head First Mobile Web
+            
+                Head First",['Lyza Danger Gardner'],False,True
+NA,Getting Started with p5.js,['Lauren McCarthy; Casey Reas; Ben Fry'],False,False
+12081193,React17 design patterns and best practices,['Carlos Santana Roldan'],False,False
+8733968,Web-Programmierung,"['Oral Avci', 'Werner Mellis']",False,False
+8687606,Java EE 5,['Antonio Goncalves'],False,False
+8771605,"JavaScript, ¡inspírate!",['Ulises Gascón González'],True,True
+9000406,Learn Programming,['Antti Salonen'],True,True
+8194569,Ajax in Oracle JDeveloper,['Deepak Vohra'],False,True
+8513024,Learning PHP 7,['Antonio Lopez'],False,False
+8711228,Pro PHP Application Performance,['Armando Padilla'],False,False
+8233800,Practical CakePHP projects,['Kai Chan'],False,True
+861437,PHP 5 recipes,['Lee Babin'],False,False
+8736144,XML by example,['Benoit Marchal'],False,True
+12772880,Head First Java Script Programming,['Eric Freeman'],False,True
+389259,Head Rush Ajax (Head First),['Brett McLaughlin'],False,True
+8680180,Java 1.4 et 5.0,['Emmanuel Puybaret'],False,False
+8680980,Head first jQuery,['Ryan Benedetti'],False,False
+8514298,Learning Web App Development: Build Quickly with Proven JavaScript Techniques,['Semmy Purewal'],False,False
+6387331,Learning jQuery 1.3,"['Jonathan Chaffer', 'Karl Swedberg']",False,False
+7025116,JavaScript & jQuery,['David Sawyer McFarland'],False,True
+8680990,jQuery Mobile,['Maximiliano R. Firtman'],False,False
+8514044,"Programming JavaScript Applications: Robust Web Architecture with Node, HTML5, and Modern JS Libraries",['Eric Elliott'],False,True
+2039906,Learning  jQuery,['Karl Swedberg'],False,True
+8509874,Interactive Data Visualization for the Web: An Introduction to Designing with D3,['Scott Murray'],False,True
+724405,DHTML Utopia Modern Web Design Using JavaScript & DOM,['Stuart Langridge'],False,True
+2938528,JavaScript for the Business Developer (Business Developers series),['Mike Faust'],False,True
+8513460,Pro Express.js: Master Express.js: The Node.js Framework For Your Web Development,['Azat Mardan'],False,True
+6388018,jQuery cookbook,['Cody Lindley'],False,False
+8696887,MooTools 1.2 beginner's guide,['Jacob Gube'],False,False
+395272,JavaScript - Comprehensive,['Gosselin'],False,True
+8680262,JavaScript,['Culverton Berry'],False,False
+81050,Essential Java script for Web professionals,"['Dan Barrett', 'Dan Livingston', 'Micah Brown']",False,True
+6442090,JavaScript 1.5 by Example,['Kingsley-Hughes'],False,False
+8512120,JavaScript: Object-Oriented Programming,"['Kumar Chetan Sharma', 'Stoyan Stefanov', 'Ved Antani']",False,False
+8513105,"jQuery for Designers : Beginners Guide, 2nd Edition",['Natalie MacLees'],False,True
+67034,JavaScript complete,['Steven Holzner'],False,False
+554308,Using JavaScript,['Andrew Wooldridge'],False,True
+302450,Web developer.com guide to building intelligent Web sites with JavaScript,"['Ford, Nigel.']",False,True
+8511954,"Node.js Web Development: Create real-time server-side applications with this practical, step-by-step guide, 3rd Edition",['David Herron'],False,True
+740969,The JavaScript anthology,"['Cameron Adams', 'James Edwards']",False,True
+8508099,"Angular: Up and Running: Learning Angular, Step by Step",['Shyam Seshadri'],False,False
+8680270,JavaScript,['John Pollock'],False,False
+8965687,"Murach's JavaScript, 2nd Edition","['Mary Delamater', 'Ray Harris']",False,True
+8180364,Beginning ASP.NET 3.5 in VB 2008,['Matthew MacDonald'],False,True
+8513699,JavaScript & jQuery: The Missing Manual,['David Sawyer McFarland'],False,True
+7360677,Webapplicaties,['Kris Merckx'],False,False
+828232,Laura Lemay's Web workshop--JavaScript,['Laura Lemay'],False,True
+1073203,Corba on the Web,['Ron Ben-Natan'],False,True
+NA,PHP3 programming browser-based applications,['David Medinets'],False,False
+NA,Web-suunnittelu,"['Jukka Korpela', 'Tero Linjama', 'Docendo (yhtiö)']",False,False
+NA,Inside Dreamweaver MX,"['J. Tarin Towers', 'Tapani Lahtinen']",False,False
