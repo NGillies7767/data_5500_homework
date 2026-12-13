@@ -1,25 +1,19 @@
 ### Requirements for Final Proj:
 
-## Storing the data in CSV files on your GitHub repository (40 points)
-#   CSV files must have at least two columns of data (three is preferred)
-
-## The ability to add new data to your dataset.  Meaning, tomorrow you can run your program again, and it will go get the latest data, and run your analysis again (40 points)
-#   Code must append new rows of data to pre-existing .csv files
-#   Code must NOT overwrite pre-existing data
-
 ## Perform analysis on the data. (40 points)
 #   Analysis can include a variety of forms of analysis (min/max/mean/trends/comparisons). Analysis should pertain to your project.
 #   Come talk to us if you can't figure out an analysis to run. 
-
-## Store your results in a results.json file on your GitHub repository server (40 points)
-#   .json results should be interpretable with the help of your video submission (see below)
-#   .json file will be overwritten each time code with results from latest analysis
 
 ## You MUST sign up for a code review to present your final project to the professor or the TAs.
 ## Code reviews must be completed no later than the last day of finals week, NO EXCEPTIONS.
 ## You are welcome to do a code review as soon as you have the project completed. No need to wait until finals week.
 
-import csv, json, os, requests
+### Final Project: Nicolis Gillies:
+
+import csv # csv: For saving data to csv files
+import json # json: Similarly, saves information to json files (specifically, analysis results)
+import os # os: Interactivity with existing files (specifically for saving and prevention of overwriting existing files)
+import requests # requests: Allows the requesting of data from APIs (Open Library is in use)
 
 def __apiRequest(subject: str, page: int, limit: int, ebook_access: bool):
     # Returns a list of works with a certain subject, with pagination, limit (being total works displayed per call), 
@@ -28,49 +22,6 @@ def __apiRequest(subject: str, page: int, limit: int, ebook_access: bool):
     offset = page * limit
     req = requests.get(f"http://openlibrary.org/subjects/{subject}.json?offset={offset}&limit={limit}&ebooks={ebook_access}")
     subj_dict = json.loads(req.text)
-    return subj_dict
-
-def subjectRequest(subject = str, call_limit = 10, ebook_access = True):
-    # Creates dictionary of books relating to a subject, where call_limit is book limit per call, and ebook_access returns ebooks only
-    print(f"--- Requesting books under subject: {subject} ---")
-    all_works = [] # empty list to store all works
-    last_page = False # indicates last page of works
-    page = 0 # current page of total works
-    total_books = 0 # total books added
-
-    # While we have a next page of works available, iterate through each page of works
-    while not last_page:
-        # Call subject, create list of works
-        temp_subj_page = __apiRequest(subject, page, call_limit, ebook_access)
-        temp_works_dict = temp_subj_page["works"]
-
-        # If page has less than call_limit, then this is last iteration
-        if len(temp_works_dict) < call_limit:
-            last_page = True
-
-        # For each work, append relevant information to dictionary
-        # Relevant info: index (identifier), cover_id (2nd identifier), title, authors, public scan available, full text available
-        for work in temp_works_dict:
-            cover_id = work["cover_id"]
-            if cover_id == None:
-                cover_id = "NA"
-            title = work["title"]
-            authors = []
-            for author in work["authors"]:
-                authors.append(author["name"])
-            public_scan = work["public_scan"]
-            fulltext = work["has_fulltext"]
-            indv_work_dict = {"cover_id": cover_id, "title": title, "authors": authors, "pub_scan": public_scan, "has_fulltext": fulltext}
-            all_works.append(indv_work_dict)
-            total_books += 1
-        
-        # Iterate to next page
-        print(f"Books indexed: {total_books}...")
-        page += 1
-
-    # Save compiled works to CSV file, then return
-    subj_dict = {"total_works": total_books, "works": all_works}
-    __savetoCSV(subject, all_works)
     return subj_dict
 
 def __savetoCSV(name: str, data: dict):
@@ -127,9 +78,152 @@ def __savetoCSV(name: str, data: dict):
             writer.writerows(new_data)
             print(f"--- Appended {new_row_len} to {name}.csv! ---\n")
 
+def subjectRequest(subject = str, call_limit = 10, ebook_access = True):
+    # Creates dictionary of books relating to a subject, where call_limit is book limit per call, and ebook_access returns ebooks only
+    print(f"--- Requesting books under subject: {subject} ---")
+    all_works = [] # empty list to store all works
+    last_page = False # indicates last page of works
+    page = 0 # current page of total works
+    total_books = 0 # total books added
 
-call_limit = 50
-subjects = ["Python", "Java", "Javascript"]
-for subject in subjects:
-    dict = subjectRequest(subject, call_limit=call_limit)
+    # While we have a next page of works available, iterate through each page of works
+    while not last_page:
+        # Call subject, create list of works
+        temp_subj_page = __apiRequest(subject, page, call_limit, ebook_access)
+        temp_works_dict = temp_subj_page["works"]
+
+        # If page has less than call_limit, then this is last iteration
+        if len(temp_works_dict) < call_limit:
+            last_page = True
+
+        # For each work, append relevant information to dictionary
+        # Relevant info: index (identifier), cover_id (2nd identifier), title, authors, public scan available, full text available
+        for work in temp_works_dict:
+            cover_id = work["cover_id"]
+            if cover_id == None:
+                cover_id = "NA"
+            title = work["title"]
+            authors = []
+            for author in work["authors"]:
+                authors.append(author["name"])
+            public_scan = work["public_scan"]
+            fulltext = work["has_fulltext"]
+            indv_work_dict = {"cover_id": cover_id, "title": title, "authors": authors, "pub_scan": public_scan, "has_fulltext": fulltext}
+            all_works.append(indv_work_dict)
+            total_books += 1
+        
+        # Iterate to next page
+        print(f"Books read: {total_books}...")
+        page += 1
+
+    # Save compiled works to CSV file, then return
+    subj_dict = {"total_works": total_books, "works": all_works}
+    __savetoCSV(subject, all_works)
+    return subj_dict
+
+class subjectDists():
+    # subjectDists acts as a compendium for storing information related to each book subject
+    # Will provide information to the distribution of authors, publicly available scans, and full text availability
+    def __init__(self, subject: str, data: dict):
+        self.data = data["works"]
+        self.subject = subject
+        self.total_works = data["total_works"]
+
+        q1_index = [self.total_works // 4, abs(-self.total_works // 4)]
+        median_index = [self.total_works // 2, abs(-self.total_works // 2)]
+        q3_index = [(self.total_works * 3) // 4, abs((-self.total_works * 3)// 4)]
+        self.quartIndicies = [0, q1_index, median_index, q3_index, self.total_works-1]
+
+    # Finds min, 1st quartile, median, 3rd quartile, max, avg, and total regarding book authors
+    def author_analysis(self):
+        author_list = []
+        for work in self.data:
+            authors = work["authors"]
+            author_list.append(len(authors))
+        sorted_author_list = sorted(author_list)
+
+        total_authors = sum(author_list)
+        avg = total_authors / self.total_works
+
+        indices = self.quartIndicies
+        min_a = sorted_author_list[indices[0]]
+        q1 = (sorted_author_list[indices[1][0]] + sorted_author_list[indices[1][1]]) / 2
+        median = (sorted_author_list[indices[2][0]] + sorted_author_list[indices[2][1]]) / 2
+        q3 = (sorted_author_list[indices[3][0]] + sorted_author_list[indices[3][1]]) / 2
+        max_a = sorted_author_list[indices[4]]
+
+        return {"total_authors": total_authors, "avg": avg, "min": min_a,
+                 "q1": q1, "median": median, "q3": q3, "max": max_a}
+
+    # Finds min, 1st quartile, median, 3rd quartile, max, avg, and total regarding books with public scans available
+    def public_scan_analysis(self):
+        total_pub_scans = 0
+        for work in self.data:
+            total_pub_scans += work["pub_scan"]
+        total_no_pub_scan = self.total_works - total_pub_scans
+        percent_pub_scans = (total_pub_scans / self.total_works) * 100
+        percent_no_pub_scan = (1 - (percent_pub_scans/100)) * 100
+
+        return {"total_pub_scans": total_pub_scans, "%_pub_scanned": percent_pub_scans,
+                 "total_no_pub_scans": total_no_pub_scan, "%_not_pub_scanned": percent_no_pub_scan}
+
+    # Finds min, 1st quartile, median, 3rd quartile, max, avg, and total for books with full text availability
+    def full_text_analysis(self):
+        total_full_text = 0
+        for work in self.data:
+            total_full_text += work["has_fulltext"]
+        total_no_full_text = self.total_works - total_full_text
+        percent_full_text = (total_full_text / self.total_works) * 100
+        percent_no_full_text = (1 - (percent_full_text/100)) * 100
+
+        return {"total_full_text": total_full_text, "%_full_text": percent_full_text,
+                 "total_no_full_text": total_no_full_text, "%_not_full_text": percent_no_full_text}
+   
+def saveResults(results: dict):
+    # Creates results.json, saves analysis results
+    with open("FinalProject/results.json", "w") as file:
+        json.dump(results, file, indent=3)
+    print("--- Analysis results saved to results.json ---")
+
+
+### Data Gathering + Data Manipulation:
+
+CALL_LIMIT = 100
+SUBJECTS = ["Python", "Java", "Javascript", "HTML", "C++"]
+
+# Initialize data dictionary, then get works for each listed subject,
+# process any new books added, then add data to dict for analysis
+df = {}
+for subject in SUBJECTS:
+    dict = subjectRequest(subject, call_limit=CALL_LIMIT)
+    df[f"{subject}"] = dict
 print("--- All books saved to CSV files! ---\n")
+
+
+### Analysis:
+
+print("--- Distribution Analysis ---")
+
+json_dict = {}
+# For each book subject in the data, find the distributions for authors,
+# public scans, and full text availability.
+for lang in list(df.keys()):
+    dist = subjectDists(lang, df[lang])
+    print(f"Subject: {lang}, with {dist.total_works} total e-books available")
+    a_anal = dist.author_analysis()
+    print("\tAuthor Analysis:")
+    print(f"\tTotal Authors: {a_anal["total_authors"]}, Avg. Authors/Book: {round(a_anal["avg"], 2)}")
+    print(f"\t5-Stat-Summary: {a_anal["min"], a_anal["q1"], a_anal["median"], a_anal["q3"], a_anal["max"]}\n")
+    ps_anal = dist.public_scan_analysis()
+    print("\tPublic Scan Analysis:")
+    print(f"\tTotal PS: {ps_anal["total_pub_scans"]}\t\t % PS: {round(ps_anal["%_pub_scanned"], 2)}%")
+    print(f"\tTotal Not PS: {ps_anal["total_no_pub_scans"]}\t % Not PS: {round(ps_anal["%_not_pub_scanned"], 2)}%\n")
+    ft_anal = dist.full_text_analysis()
+    print("\tFull Text Availability Analysis:")
+    print(f"\tTotal Books w/ FT: {ft_anal["total_full_text"]}\t % w/ FT: {round(ft_anal["%_full_text"], 2)}%")
+    print(f"\tTotal Not FT: {ft_anal["total_no_full_text"]}\t % Not w/ FT: {round(ft_anal["%_not_full_text"], 2)}%\n")
+    json_dict[lang] = {"subject": dist.subject, "total_works": dist.total_works, "author_analysis": a_anal,
+                       "public_scan_analysis": ps_anal, "full_text_analysis": ft_anal}
+
+# Save analysis results to results.json file
+saveResults(json_dict)
