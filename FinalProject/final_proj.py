@@ -189,7 +189,7 @@ def saveResults(results: dict):
 ### Data Gathering + Data Manipulation:
 
 CALL_LIMIT = 100
-SUBJECTS = ["Python", "Java", "Javascript", "HTML", "C++"]
+SUBJECTS = ["Python", "C", "Java", "C++", "SQL"]
 
 # Initialize data dictionary, then get works for each listed subject,
 # process any new books added, then add data to dict for analysis
@@ -227,3 +227,6 @@ for lang in list(df.keys()):
 
 # Save analysis results to results.json file
 saveResults(json_dict)
+
+
+### Analysis Interpretation:

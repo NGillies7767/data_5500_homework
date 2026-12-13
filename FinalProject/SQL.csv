@@ -1,0 +1,260 @@
+cover_id,title,authors,pub_scan,has_fulltext
+299637,SQL for Dummies,"['Allen G. Taylor', 'Reinhard Engel']",False,True
+6616859,SQL in a Nutshell,"['Kevin E. Kline', 'Kevin Kline', 'Daniel Kline', 'Brand Hunt', 'Russell J. T. Dyer', 'Russell Dyer']",False,True
+388798,SQL,"['Jonathan Gennick', 'Alice Zhao']",False,True
+5076309,High Performance MySQL,"['Jeremy D. Zawodny', 'Derek J. Balling', 'Baron Schwartz', 'Peter Zaitsev', 'Baron Schwartz. Peter Zaitsev. Vadim Tkachenko. Jeremy D. Zawodny. Arjen Lentz. Derek J. Balling']",False,True
+1211938,Theory and practice of relational databases,"['Stefan Stanczyk', 'Stefan Stanczyk', 'Bob Champion', 'Richard Leyton']",False,False
+5451413,Database systems,['Peter Rob'],False,True
+5724818,"Learning PHP, MySQL & JavaScript",['Robin Nixon'],False,True
+1245505,Data management,"['Richard Thomas Watson', 'Richard T. Watson', 'Rick T. Watson']",False,True
+388738,Oracle SQL*Plus,['Jonathan Gennick'],False,True
+388743,MySQL,['George Reese'],False,True
+6770148,Transact-SQL Cookbook,"['Aleš Špetič', 'Jonathan Gennick']",False,True
+9263847,The Manga Guide to Databases,"['Mana Takahashi', 'Mana Takahashi; ShoÌ„ko Azuma; OÌ„musha.']",False,True
+410712,Sams teach yourself SQL in 10 minutes,['Ben Forta'],False,True
+805857,Oracle SQL*Plus,['Jonathan Gennick'],False,True
+14395999,Relational data clustering,"['Bo Long', 'Zhongfei Zhang', 'Philip S. Yu']",False,True
+NA,"Practical Guide for Oracle SQL, T-SQL and MySQL",['Preston Zhang'],False,False
+11741663,Web database applications with PHP & MySQL,"['Hugh E. Williams', 'David Lane']",False,True
+92314,A first course in database systems,"['Jeffrey D. Ullman', 'Jennifer D. Widom']",False,True
+5339090,Database systems,"['Hector Garcia-Molina', 'Jeffrey D. Ullman', 'Jennifer D. Widom']",False,True
+5425522,An introduction to database systems,['C. J. Date'],False,False
+7430390,Building Bioinformatics Solutions,['Conrad Bessant'],False,False
+1595217,Oracle Internals,['Donald K. Burleson'],False,False
+389136,Oracle PL/SQL Programming,"['Steven Feuerstein', 'Bill Pribyl']",False,True
+193831,Practical business intelligence with SQL Server 2005,"['John C. Hancock', 'John C. Hancock', 'Roger Toren']",False,True
+5194929,SQL Server 2008 Transact-SQL recipes,"['Joseph Sack', 'Joseph Sack']",False,False
+8146016,Mastering Microsoft SQL server 2005,"['Mike Gunderloy', 'Joseph L. Jorden', 'David W. Tschanz']",False,True
+13228707,SQL QuickStart Guide,['Walter Shields'],False,False
+534364,OCP,"['Doug Stuns', 'Matthew Weishan']",False,False
+136631,A guide to the SQL standard,['C. J. Date'],False,True
+8119805,Practical PostgreSQL,"['John C Worsley', 'John C. Worsley', 'Joshua D. Drake']",False,True
+299777,PHP & MySQL for dummies,['Janet Valade'],False,True
+8622311,Beginning MySQL,"['Robert Sheldon', 'Geoff Moes']",False,False
+8622357,Beginning SQL,"['Paul Wilton', 'John Colby']",False,False
+1111971,Introduction to SQL server 2005,"['James T. Perry', 'Gerald V. Post']",False,False
+784062,"Database--principles, programming, and performance","[""Patrick O'Neil"", ""Elizabeth O'Neil""]",False,True
+53968,SQL 3,['Paul J. Fortier'],False,True
+1463014,OCP,"['Joseph C. Johnson', 'Matthew Weishan', 'Joe Johnson']",False,False
+8636303,The definitive guide to db4o,"['Jim Paterson', 'Stefan Edlich', 'Henrik Hörning', 'Reidar Hörning']",False,False
+14417211,Learning MySQL and MariaDB,['Russell J. T. Dyer'],False,False
+410967,Sams teach yourself DB2 Universal Database in 21 days,"['Susan M. Visser', 'Susan Visser', 'Bill Wong']",False,True
+805780,MySQL and mSQL,['Randy Jay Yarger'],False,True
+388565,Managing and using MySQL,"['George Reese', 'Tim King', 'Randy Yarger', 'Hugh Williams', 'Randy Jay Yarger']",False,True
+389081,The art of SQL,"['Stephane Faroult', 'Peter Robson']",False,False
+805671,Advanced Oracle PL/SQL,"['Steven Feuerstein', 'Deborah Russell']",False,True
+1971204,Foundations of SQL Server 2005 Business Intelligence,['Lynn Langit'],False,True
+410912,"Sams teach yourself PHP, MySQL and Apache in 24 hours",['Julie C. Meloni'],False,True
+784191,Understanding SQL and Java together,"['Jim Melton', 'Andrew Eisenberg']",False,True
+NA,PHP ja MySQL,"['Rami Heinisuo', 'Samuli Lintula', 'Elina Heinisuo', 'Kauppakaari-yhtymä']",False,False
+898054,Understanding Sybase SQL Server 11,"['Sridharan Kotta', 'Gopinath Chandra', 'Tanyaa Knopp']",False,True
+61851,"SQL, the complete reference",['James R. Groff'],False,True
+410780,PostgreSQL developer's handbook,"['Ewald Geschwinde', 'Hans-Jüergen Schöenig']",False,False
+898058,Official Sybase SQL anywhere,"['Derek Ball', 'Ian Richmond', 'Steve Clayton']",False,False
+805914,Oracle SQL,['David C. Kreines'],False,True
+866527,Microsoft Access VBA programming for the absolute beginner,['Michael A. Vine'],False,False
+388519,MySQL Cookbook,['Paul DuBois'],False,True
+10765682,Incomplete data and data dependencies in relational databases,['Sergio Greco'],False,True
+389062,Learning  MySQL,"['Seyed M.M. ""Saied"" Tahaghoghi', 'Hugh Williams']",False,True
+1440824,MCSE SQL Server 2000 administration for dummies,"['Rozanne Murphy Whalen', 'Rozanne Whalen', 'Dan Whalen']",False,False
+6897426,An introduction to database systems,"['C. J. Date', 'C.J. Date']",False,True
+6807578,Oracle8 PL/SQL programming,['Scott Urman'],False,True
+8702995,Oracle database 11g release 2 high availability,['Scott Jesse'],False,False
+1595689,Physical Database Design Using Oracle,['Donald K. Burleson'],False,True
+NA,Gentle Introduction to Effective Computing in Quantitative Research,"['Harry J. Paarsch', 'Konstantin Golyaev']",False,False
+8701569,OCP,['Bob Bryla'],False,False
+6539485,Microsoft SQL Server 2000 administrator's companion,"['Marcilina Garcia', 'Jamie Reding', 'Edward Whalen', 'Steve Adrien DeLuca']",False,True
+1892295,MCSE training guide,"['David Lafferty', 'Brad McGehee', 'Chris Miller', 'Wayne Smith', 'Deanna Townsend', 'Stephen Wynkoop']",False,True
+9278982,SQL and relational theory,['C. J. Date'],False,True
+784127,Developing time-oriented database applications in SQL,"['Richard T. Snodgrass', 'Christian S. Jensen']",False,True
+554984,Automating Microsoft Access with VBA,['Susan Sales Harkins'],False,True
+410939,Microsoft Office Access 2003 in a snap,['Alison Balter'],False,True
+8462389,Absolute beginner's guide to Microsoft Office Access 2003,['Mike Gunderloy'],False,True
+6598320,Microsoft Access 2002 10 minute guide,['Joseph W. Habraken'],False,True
+8173792,FileMaker Pro 10 Bible,['Ray Cologon'],False,True
+302781,MySQL Enterprise Solutions,"['Alexander ""Sasha"" Pachev']",False,True
+410370,Sams Teach Yourself Microsoft Access 2000 in 21 Days,['Paul Cassel'],False,True
+NA,Computing with end-user applications,"['Nancy B. Stern', 'N. Stern', 'R.A. Stern']",False,False
+12187943,Access 2010,['Axzo Press Axzo Press'],False,True
+2425262,10 projects you can do with Microsoft SQL Server 7,"['Karen L Watterson', 'Karen Watterson', 'Bill Shadish', 'Garth Wells']",False,False
+554744,Access 2002 Programming by Example,['Bob Villareal'],False,False
+916258,"Beginning E-Commerce with Visual Basic, ASP, SQL server 7.0 and MTS",['Matthew Reynolds'],False,True
+14392339,Cassandra Design Patterns,['Sanjay Sharma'],False,True
+1363284,Fast track MCSE,"['Andy Ruth', 'Anil Desai']",False,True
+8622328,Beginning PHP and PostgreSQL e-commerce,"['Cristian Darie', 'Emilian Balanescu', 'Mihai Bucica']",False,False
+8708196,PostgreSQL,['Regina Obe'],False,False
+762859,Oracle 10g,['Joan Casteel'],False,False
+410315,Teach yourself PL/SQL in 21 days,['Tom Luers'],False,True
+554525,Special edition using SQL,['Rafe Colburn'],False,True
+4973038,SQL,['James R Groff         '],False,False
+NA,SQLWindows 5,"['Suneet Shah', 'Chris Griswold']",False,True
+135178,A guide to SYBASE and SQL Server,['D. McGoveran'],False,True
+2951548,Beginning SQL Server 2008 for Developers,['Robin Dewson'],False,True
+520770,Microsoft SQL Server 7 secrets,"['David K. Rensin', 'Andrew M. Fedorchek', 'William C. Amo']",False,False
+1335306,SQLserver 2005 compact edition,"['Trent Swanson', 'Prashant Dhingra']",False,False
+8694853,Microsoft SQL Server 2005 analysis services,"['Edward Melomed', 'Irina Gorbach', 'Alexander Berger', 'Py Bateman']",False,False
+674745,"SQL-99 complete, really","['Peter Gulutzan', 'Trudy Pelzer']",False,False
+461852,PostgreSQL,"['Korry Douglas', 'Susan Douglas']",False,True
+461654,MCSE training guide,"['David Besch', 'Sean Baird', 'Chris Miller', 'Denis Darveau', 'Wayne Smith', 'Deanna Townsend']",False,True
+461653,MCSE,"['Christoph Wille', 'Damir Bersinic', 'Tim Crothers', 'Brad McGehee', 'Rob Scrimger']",False,True
+1930197,SQL database programming with Java,"['Bill McCarty', 'Bill McCarthy']",False,True
+57005,Schaum's outline of fundamentals of SQL programming,"['Ramon Mata-Toledo', 'Pauline Cushman']",False,True
+411012,MySQL Language Reference,['MySQL AB'],False,False
+13147319,Mastering Zabbix,"['Andrea Dalle Vacche', 'Stefano Kewan Lee']",False,True
+NA,SQL-opas,"['Ari Hovi', 'Suomen atk-kustannus']",False,False
+951602,Mastering phpMyAdmin for Effective MySQL Management,['Marc DeLisle'],False,True
+861472,Beginning PHP and MySQL 5,['W. Jason Gilmore'],False,False
+2097770,The Handbook for Reluctant Database Administrators,['Josef Finsel'],False,True
+135851,PostgreSQL,['Bruce Momjian'],False,False
+11719121,SQL,['F.D. Rolland'],False,True
+554484,Special Edition Using Visual FoxPro 6,['Menachem Bazian'],False,True
+11736746,Using Microsoft Access 2000,['Susan Harkins'],False,True
+410616,Sams Teach Yourself MySQL in 21 Days,['Mark Mazlakowski'],False,False
+521977,Beginning Access 2003 VBA (Programmer to Programmer),['Denise M. Gosnell'],False,True
+5065839,Understanding S. Q. L.,['Elizabeth Lynch'],False,True
+2928190,MCSE SQL 7 System Administration Prep and Cram Pack,"['Certification Insider Press', 'CIP Author Team']",False,False
+NA,Sql Server,"['Mark Whitehorn', 'Mary Whitehorn']",False,False
+NA,Sql Server,"['Mark Whitehorn', 'Mary Whitehorn']",False,False
+3063214,"PHP MySQL Web Programming Interview Questions, Answers, and Explanations","['Jim Stewart', 'ITCOOKBOOK']",False,False
+3227550,Handling von Informationssystemen mit SQL (PC-Trainer Informationssysteme),"['Richard Lackes', 'Wolfgang Brandl', 'Markus Siepermann']",False,False
+NA,Problem solving for MDX for SQL Server 2005,"['Mark Whitehorn', 'Robert Zare', 'Mosha Pasumansky']",False,False
+2605815,Starting with SQL,"['Rob Francis', 'Jamsa Development', 'Jamsa Media Group', 'Prima Games']",False,False
+NA,SQL Server 2005 Implementation and Maintenance (Exam 70-431) (Microsoft Official Academic Course),[],False,False
+NA,Performance Testing with Jmeter - Second Edition,['Bayo Erinlec'],False,False
+410520,Sams Teach Yourself Microsoft Access 2000 Programming in 24 Hours,['Paul Kimmel'],False,False
+554705,Special Edition Using Microsoft Access 2002,['Roger Jennings'],False,True
+1488817,The complete idiot's guide to Microsoft Access 2000,['Joseph W. Habraken'],False,True
+79854,SQL clearly explained,['Jan L. Harrington'],False,True
+776838,"Access 2003 Programming by Example with VBA,  XML,  and ASP",['Julitta Korol'],False,False
+10660239,Not Only SQL,"['Vincent Lozano', 'Étienne Georges']",False,False
+10969168,Business processes,['Daniel Deutch'],False,True
+NA,OCA Oracle Database SQL Exam Guide (Exam 1Z0-071),"[""Steve O'Hearn""]",False,False
+11968766,SQL Queries Succinctly,['Nick Harrison'],False,False
+2320939,Informix SQL Reference Library,['Informix Software'],False,False
+6717929,PostgreSQL 9.0 High Performance,['Gregory Smith'],False,False
+6550899,PHP and MySQL Web development,['Luke Welling'],False,True
+6559809,Sams teach yourself Microsoft Access 2000 in 24 hours,['Craig Eddy'],False,True
+554429,Using Microsoft Access 97,['Susan Sales Harkins'],False,True
+NA,Database systems,['Peter Rob'],False,False
+9895693,Cassandra,['Edward Capriolo'],False,False
+9624843,Einstieg in SQL,['Marcus Throll'],False,False
+9702575,Grundkurs Datenbankentwicklung,['Stephan Kleuker'],False,False
+8697966,MySQL High Availability,['Charles Bell'],False,False
+8691624,Mastering phpMyAdmin 2.11 for effective MySQL management,['Marc Delisle'],False,False
+82462,Database systems,[],False,False
+1872377,Oracle 10g Developing Media Rich Applications,"['Lynne Dunckley', 'Larry Guros']",False,False
+8703062,Oracle Web Services Manager,['Sitaraman Lakshminarayanan'],False,False
+9836578,Learn SQL in a weekend,['Deanna Dicken'],False,False
+9894835,PostgreSQL,['Peter Eisentraut'],False,False
+410568,PHP and MySQL Web development,[],False,False
+7290581,Microsoft Access 2000 MOUS cheat sheet,['Joseph W. Habraken'],False,True
+9500646,SQL in 21 Tagen,['Ryan K. Stephens'],False,False
+66906,Access 2000,['Virginia Andersen'],False,True
+NA,The Visibooks guide to Access 2003,['Tony Fowlie'],False,False
+NA,Access 2000 programming from the ground up,['Whil Hentzen'],False,False
+66869,SQL programmer's reference,['Kishore Bhamidipati'],False,True
+4294675,OCP introduction to Oracle9i,['Jason S. Couchman'],False,True
+11694290,Peter Norton's guide to Access 2000 programming,['Peter Norton'],False,True
+NA,OCA Oracle database,"[""Steve O'Hearn""]",False,False
+NA,Urban Data Management,"['Rumor Massimo', 'Volker Coors', 'Elfriede M. Fendel', 'Sisi Zlatanova']",False,False
+534335,Access 2000 VBA handbook,['Susann Novalis'],False,True
+9701166,Oracle CRM on demand reporting,['Michael D. Lairson'],False,False
+4945472,The database experts' guide to SQL,['Frank Lusardi'],False,True
+4056101,Relational databases and knowledge bases,['G. Gardarin'],False,True
+2228106,Handbook on architectures of information systems,"['Péter Bernus', 'Kai Mertins']",False,False
+8514558,Pro Oracle SQL (Expert's Voice in Oracle),"['Karen Morton', 'Kerry Osborne', 'Robyn Sands', 'Riyaj Shamsudeen', 'Jared Still']",False,True
+8642582,Einführung in SQL,['Alan Beaulieu'],False,False
+8735817,The 2009-2014 world outlook for relational database management systems (RDBMS),['Philip M. Parker'],False,False
+8722156,SQL-Anfragen,[],False,False
+8722161,SQL-Datenbanken,"['Alfred Moos', 'Gerhard Daues']",False,False
+8722170,SQL mit ORACLE,['Wolf-Michael Kähler'],False,False
+8722173,SQL pour Oracle,['Christian Soutou'],False,False
+8703014,Oracle 10g developing media rich applications,['Larry Guros'],False,False
+8703019,Oracle 10g sous windows,['Gilles Briard'],False,False
+8710680,Programmierung des OS/2 Extended Edition Database Manager,['Edgar Zeit'],False,False
+8619143,Archivierung in Datenbanksystemen,['Ralf Schaarschmidt'],False,False
+8635761,Datenbank-Engineering,"['Alfred Moos', 'Gerhard Daues']",False,False
+8635771,Datenbanken und SQL,['Edwin Schicker'],False,False
+8714488,Relacyjne bazy danych w środowisku Sybase,['Iwona Poźniak-Koszałka'],False,False
+8714500,Relationale Datenbanksysteme,"['Peter Kleinschmidt', 'Christian Rank']",False,False
+8714501,Relationale Datenbanksysteme,"['Peter Kleinschmidt', 'Christian Rank']",False,False
+8714507,Relationale Datenbanken und SQL,['Günter Matthiesen'],False,False
+8714509,Relationales und objektrelationales SQL,['Wolf-Michael Kähler'],False,False
+8512875,MySQL Cookbook: Solutions for Database Developers and Administrators,['Paul DuBois'],False,True
+410386,Sams teach yourself Access 97 in 10 minutes,['Faithe Wempen'],False,True
+410443,Sams  Teach yourself Microsoft Access 2000 in 10 minutes,['Faithe Wempen'],False,True
+2907680,Advanced filemaker pro 6 web development,['Bob Bowers'],False,True
+2323171,A first course in database systems,"['Jeffrey D. Ullman', 'Jennifer D. Widom']",False,False
+8126518,Access 2013 for dummies,['Laurie Ulrich-Fuller'],False,True
+7667842,Mos 2013 Study Guide For Microsoft Access,['John Pierce'],False,True
+10016129,My SQL,['Sophia Fraser'],False,False
+7779230,Filemaker Pro 12 The Missing Manual,['Susan Prosser'],False,True
+410449,Sams teach yourself SAP R/3 in 10 minutes,['Simon Sharpe'],False,True
+410371,Sams teach yourself Access 97 in 21 days,['Paul Cassel'],False,True
+1103563,Oracle Web Application Programming for PL/SQL Developers,"['Susan Boardman', 'Melanie Caffrey', 'Solomon Morse', 'Benjamin Rosenzweig']",False,False
+1082350,Introduction to Relational Databases,"['Christopher Allen', 'Catherine Creary', 'Simon Chatwin']",False,False
+62079,Portable DBA,"['Damir Bersinic', 'Stephen Giles']",False,False
+62317,Expert Oracle PL/SQL (Osborne Oracle Press),"['Ron Hardman', 'Michael McLaughlin']",False,False
+4126771,"SQL, the structured query language",['Carolyn J. Hursch'],False,True
+1106239,Informix Guide to SQL,"['Signe Haugen', 'Catherine Lyman', 'Mary Ludloff', 'David Cortesi']",False,False
+1108422,Creating SQL Server 2005 Applications with Visual Studio,"['Joline Morrison', 'Michael Morrison']",False,False
+1715444,Oracle Tuning Power Scripts,"['Harry Conway', 'Mike Ault']",False,False
+955456,Client-Server Applications with Visual FoxPro and SQL Server,"['Chuck Urwiler', 'Gary DeWitt', 'Mike Levy', 'Leslie Koorhan']",False,False
+534308,SQL Server and ADO Programming Complete,"['Sybex Inc.', 'Sybex Inc.']",False,False
+1335074,McSe SQL Server 6.5 Administration in 14 Days (Sams Teach Yourself),"['Damir Bersinic', 'Brad McGehee', 'Chris Miller', 'Matthew Shepker']",False,False
+1113883,Hands-On SQL,"['Robert Groth', 'David Gerber']",False,False
+56373,Administering SQL Server 7,"['Divya Chaturvedi', 'Paritosh Prathak', 'Paritosh Pathak']",False,False
+NA,Inside Relational Databases with Examples in SQL Server,"['Mark Whitehorn', 'Bill Marklyn']",False,False
+8047439,The concise guide to XFree 86 for Linux,['Aron Hsiao'],False,True
+15278128,Blockchain Data Engineering Guide,['Vincent Charles'],False,False
+NA,Matka tietokantaan - oppaana SQL,"['Sami Airo', 'Pekka Hirvi', 'Jarmo Peltoniemi', 'Suomen atk-kustannus']",False,False
+NA,Tiedon hallinta,['Seppo Peltonen'],False,False
+NA,SQL,"['Martti Laiho', 'Atk-instituutti']",False,False
+6440273,The Unofficial Guide to Microsoft Office Access 2007,['Jim Keogh'],False,True
+6442601,Access Forms & Reports For Dummies,['Brian Underdahl'],False,False
+6427457,Access 2007 VBA Programming For Dummies,['Joseph C Stockman'],False,False
+6427788,Oracle Database 11g The Complete Reference,['Kevin Loney'],False,False
+6446351,Oracle 11i E-Business Suite from the Front Lines,['April J Wells'],False,False
+6432875,Access® 2010 For Dummies®,['Laurie Ulrich Fuller'],False,False
+NA,SQL-tiedonhallintajärjestelmä,['Tapani Kalmi'],False,False
+6434050,MySQL and Java Developer's Guide,['Mark Matthews'],False,False
+7366590,Fundamentals of Relational Databases,['Ramon A Mata-Toledo'],False,True
+8703000,Oracle DBA on Unix and Linux,['Mike Wessler'],False,False
+NA,SQL tietokantaohjelmointi trainer,"['Ryan K. Stephens', 'Jussi Arola']",False,False
+900133,Database design manual,['Matthew Norman'],False,False
+554418,Special Edition Using Microsoft Access 2000,['Roger Jennings'],False,True
+840175,Advanced ANSI SQL Data Modeling and Structure Processing,['Michael M. David'],False,True
+15299036,SQL Interview Questions for Data Engineers,['Vincent Charles'],False,False
+NA,PHP,['Matt Zandstra'],False,False
+NA,CGI- ja ASP -ohjelmointi,"['Juha Peltomäki', 'Ville Inkinen', 'Ari Rantala']",False,False
+NA,E-kauppa,"['Matthew Reynolds', 'Jussi Arola']",False,False
+NA,"Tietokantojen käyttö Internetissä, ASP 3.0","['Jesper Ek', 'Stefan Arvidsson', 'Ulrika Eriksson']",False,False
+NA,PHP,"['Ari Rantala', 'Docendo (yhtiö)']",False,False
+66896,Windows NT Microsoft Cluster Server,['Richard R. Lee'],False,True
+942238,Data mining and statistical analysis using SQL,"['Jr., John N. Lovett', 'Robert P. Trueblood', 'John N. Lovett Jr.']",False,True
+15276361,Big Data,['Ibon Reinoso'],False,False
+805763,Transact-SQL programming,['Kevin E. Kline'],False,True
+8646556,Essential SQL on SQL server 2008,['Sikha Bagui'],False,False
+805903,Oracle PL/SQL developer's workbook,['Steven Feuerstein'],False,True
+8614238,Advanced SQL: 1999,['Jim Melton'],False,False
+NA,Sams teach yourself SQL in one hour a day,['Ryan K. Stephens'],False,False
+388966,Learning SQL (Learning),['Alan Beaulieu'],False,True
+13099143,SQL cookbook,"['Molinaro, Anthony database developer']",False,True
+8680674,Joe Celko's SQL for smarties,['Joe Celko'],False,False
+8722159,SQL clearly explained,['Jan L. Harrington'],False,False
+410311,Sams Teach Yourself SQL in 21 Days,['Jeff Perkins'],False,True
+861488,SQL Server 2005 T-SQL recipes,['Joseph Sack'],False,False
+861410,Pro SQL Server 2005,"['Davidson, Louis.']",False,False
+2951557,Accelerated SQL Server 2008 (Accelerated),['Jan D. Narkiewicz'],False,True
+193953,Inside SQL Server 2005 Tools (Microsoft Windows Server System Series),"['Michael Raheem', 'Dima Sonkin', 'Thierry D¿Hers', 'Kami LeMonds']",False,True
+NA,SQL tietokantaohjelmointi,"['Ryan K. Stephens', 'Jussi Arola']",False,False
+NA,Inside Java J2EE,"['Mark Wutka', 'Mari Nelimarkka']",False,False
+5426292,"Programming in SQL with ORACLE, Ingres and dBase","['Carter, John']",False,True
+8512348,Rails: Novice to Ninja: Build Your Own Ruby on Rails Website,"['Glenn Goodrich', 'Patrick Lenz']",False,True
+134329,JDBC database access with Java,['Graham Hamilton'],False,True
+8158504,Bases de datos,['Mercedes Marqués Andrés'],True,True
+9000406,Learn Programming,['Antti Salonen'],True,True
+8512242,"Data Analysis Using SQL and Excel, 2nd Edition",['Gordon S. Linoff'],False,False
+8733911,Web database applications with PHP & MySQL,['Hugh E. Williams'],False,True
+NA,SQL,"['Tommi Lahtonen', 'Docendo (yhtiö)']",False,False
+NA,Tietokantojen suunnittelu & indeksointi,"['Ari Hovi', 'Jouni Huotari', 'Tapio Lahdenmäki', 'Docendo (yhtiö)']",False,False

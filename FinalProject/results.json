@@ -24,6 +24,31 @@
          "%_not_full_text": 62.04379562043796
       }
    },
+   "C": {
+      "subject": "C",
+      "total_works": 314,
+      "author_analysis": {
+         "total_authors": 402,
+         "avg": 1.2802547770700636,
+         "min": 0,
+         "q1": 1.0,
+         "median": 1.0,
+         "q3": 1.0,
+         "max": 14
+      },
+      "public_scan_analysis": {
+         "total_pub_scans": 5,
+         "%_pub_scanned": 1.5923566878980893,
+         "total_no_pub_scans": 309,
+         "%_not_pub_scanned": 98.40764331210191
+      },
+      "full_text_analysis": {
+         "total_full_text": 153,
+         "%_full_text": 48.72611464968153,
+         "total_no_full_text": 161,
+         "%_not_full_text": 51.27388535031847
+      }
+   },
    "Java": {
       "subject": "Java",
       "total_works": 568,
@@ -49,56 +74,6 @@
          "%_not_full_text": 54.22535211267605
       }
    },
-   "Javascript": {
-      "subject": "Javascript",
-      "total_works": 236,
-      "author_analysis": {
-         "total_authors": 331,
-         "avg": 1.402542372881356,
-         "min": 0,
-         "q1": 1.0,
-         "median": 1.0,
-         "q3": 1.0,
-         "max": 6
-      },
-      "public_scan_analysis": {
-         "total_pub_scans": 10,
-         "%_pub_scanned": 4.23728813559322,
-         "total_no_pub_scans": 226,
-         "%_not_pub_scanned": 95.76271186440678
-      },
-      "full_text_analysis": {
-         "total_full_text": 106,
-         "%_full_text": 44.91525423728814,
-         "total_no_full_text": 130,
-         "%_not_full_text": 55.08474576271186
-      }
-   },
-   "HTML": {
-      "subject": "HTML",
-      "total_works": 300,
-      "author_analysis": {
-         "total_authors": 541,
-         "avg": 1.8033333333333332,
-         "min": 0,
-         "q1": 1.0,
-         "median": 1.0,
-         "q3": 2.0,
-         "max": 16
-      },
-      "public_scan_analysis": {
-         "total_pub_scans": 2,
-         "%_pub_scanned": 0.6666666666666667,
-         "total_no_pub_scans": 298,
-         "%_not_pub_scanned": 99.33333333333333
-      },
-      "full_text_analysis": {
-         "total_full_text": 144,
-         "%_full_text": 48.0,
-         "total_no_full_text": 156,
-         "%_not_full_text": 52.0
-      }
-   },
    "C++": {
       "subject": "C++",
       "total_works": 314,
@@ -122,6 +97,31 @@
          "%_full_text": 48.72611464968153,
          "total_no_full_text": 161,
          "%_not_full_text": 51.27388535031847
+      }
+   },
+   "SQL": {
+      "subject": "SQL",
+      "total_works": 259,
+      "author_analysis": {
+         "total_authors": 430,
+         "avg": 1.6602316602316602,
+         "min": 0,
+         "q1": 1.0,
+         "median": 1.0,
+         "q3": 2.0,
+         "max": 6
+      },
+      "public_scan_analysis": {
+         "total_pub_scans": 2,
+         "%_pub_scanned": 0.7722007722007722,
+         "total_no_pub_scans": 257,
+         "%_not_pub_scanned": 99.22779922779922
+      },
+      "full_text_analysis": {
+         "total_full_text": 120,
+         "%_full_text": 46.33204633204633,
+         "total_no_full_text": 139,
+         "%_not_full_text": 53.66795366795367
       }
    }
 }
