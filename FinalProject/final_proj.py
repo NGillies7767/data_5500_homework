@@ -181,12 +181,13 @@ def saveResults(results: dict):
 
 
 # Constants, can change searched subjects for another analysis!
-CALL_LIMIT = 100
+# Recommended call-limit: between 10 and 100 (can only process one call per second)
+CALL_LIMIT = 25
 SUBJECTS = ["Python", "C", "Java", "Javascript", "SQL"]
 
 
 ### Data Gathering + Data Manipulation:
-print("--- Data Gathering + Manipulation ---")
+print("--- Data Gathering + Manipulation ---\n")
 
 # Initialize data dictionary, then get works for each listed subject,
 # process any new books added, then add data to dict for analysis
